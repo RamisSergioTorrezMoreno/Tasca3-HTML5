@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Taula B. Resultat</title>
+</head>
+<body>
+
+<table border="1" width="920" cellpadding="0" cellspacing="0">
+    <tr>
+        <td colspan="3" align="center" bgcolor="#C0C0C0">
+            <b>Taula B. Resultat</b>
+        </td>
+    </tr>
+
+    <tr>
+        <!-- IZQUIERDA -->
+        <td width="260" valign="top">
+            <!-- FORMULARIO -->
+            <table border="1" width="100%" bgcolor="#0000FF" cellpadding="5">
+                <tr>
+                    <td align="center">
+                        <font color="white" size="4"><b>Formulari</b></font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <form name="f1">
+                            <font color="white">
+                                Nom:<br>
+                                <input type="text" name="nom" size="16"><br><br>
+                                <input type="text" name="cognoms" size="16"><br><br>
+
+                                Sexe:
+                                <input type="radio" name="sexe" value="H"> H
+                                <input type="radio" name="sexe" value="M"> M<br><br>
+
+                                Aficions:
+                                <input type="checkbox" name="aficions" value="esports"> Esports
+                                <input type="checkbox" name="aficions" value="treball"> Treball<br><br>
+
+                                Edat:
+                                <select name="edat">
+                                    <option>Entre 16 i 20</option>
+                                    <option>Entre 21 i 30</option>
+                                    <option>Entre 31 i 40</option>
+                                    <option>Més de 40</option>
+                                </select><br><br>
+
+                                <input type="button" value="Enviar" onclick="comprovar()">
+                                <input type="reset" value="Borrar">
+                            </font>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- TABLA ANIDADA AMARILLA -->
+            <table border="1" width="100%" bgcolor="#FFFF00" cellpadding="3">
+                <tr>
+                    <td colspan="4" align="center"><b>Inserirem un altre taula</b></td>
+                </tr>
+                <tr>
+                    <td colspan="4" align="center"><b>Taula Prova</b></td>
+                </tr>
+                <tr>
+                    <td align="center">A</td>
+                    <td align="center">B</td>
+                    <td align="center">C</td>
+                    <td align="center">D</td>
+                </tr>
+                <tr>
+                    <td align="center">E</td>
+                    <td colspan="2">&nbsp;</td>
+                    <td align="center">F</td>
+                </tr>
+                <tr>
+                    <td align="center">G</td>
+                    <td align="center">H</td>
+                    <td align="center">I</td>
+                    <td align="center">J</td>
+                </tr>
+            </table>
+        </td>
+
+        <!-- DERECHA -->
+        <td colspan="2" valign="top">
+            <!-- ESTILOS DE LETRAS -->
+            <table border="1" width="100%" bgcolor="#FF0000" cellpadding="5">
+                <tr>
+                    <td>
+                        <font color="white"><b>Aquí provar tots els estils de lletres</b></font><br>
+                        <b>Negreta</b>
+                        <i>Itàlica</i>
+                        <u>marcada</u>
+                        <strike>Destacada</strike>
+                        "Entre comes"
+                        <small>Lletra petita</small>
+                        <big>Remarcada</big>
+                        logo.<br>
+                        <sup>1</sup>, m<sup>2</sup>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- ENLACES -->
+            <table border="1" width="100%" bgcolor="#A9A9A9" cellpadding="5">
+                <tr>
+                    <td align="center">
+                        <b>Aquí provar tots els tipus d'enllaços</b><br>
+                        <a href="#">Tornar al menú</a> |
+                        <a href="tasca3-exercici6.html">Tornar a la Taula A. Estructura</a> |
+                        <a href="https://www.google.com" target="_blank">Google</a> |
+                        <a href="https://calendar.google.com" target="_blank">Calendar</a>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- LISTAS -->
+            <table border="1" width="100%" cellpadding="5">
+                <tr>
+                    <td width="50%" bgcolor="#FF69B4" valign="top">
+                        <b>Exemple de llistes ordenades</b>
+                        <ol>
+                            <li>Aplicacions Web</li>
+                            <li>Sistemes operatius en xarxa</li>
+                            <li>Seguretat</li>
+                            <li>Bases de dades</li>
+                        </ol>
+                    </td>
+                    <td width="50%" bgcolor="#00FF00" valign="top">
+                        <b>Exemple de llistes desordenades</b>
+                        <ul>
+                            <li>Aplicacions Web</li>
+                            <li>Sistemes operatius en xarxa</li>
+                            <li>Seguretat</li>
+                            <li>Bases de dades</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- IMAGEN (incluida) -->
+            <table border="1" width="100%" bgcolor="#800080" cellpadding="8">
+                <tr>
+                    <td align="center">
+                        <font color="white"><b>Imatge</b></font><br><br>
+                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAABaCAIAAABc0a8TAAAB0UlEQVR4nO3cQU7CQBiAUTAeAe6g9z8M3qEewgUJMV0YtHb6tXlvxYr8pl+Y6VA5Xy5vJyh52XoAmBMlOaIkR5TkiJIcUZIjSnJESY4oyRElOaIkR5TkiJIcUZLzuvUA/2+abuu9+fX6vt6bc3fAKE+rpbNq7jxYvskRJTmiJGfRntItxd41r+DSGx23FHsXvIKWb3JESY4oyTnm4XnQhrvk3d0yinKcTeLY4y2j5ZscUZIjSnJESY4oyRElOYOOhKbPj/uLa+k3WptTzUSGHDnGiE/Kx98ze72t5lQzkSEHj9E9PG+e+jan+tnuZu5G+efvP5rPCDa/Zmz2OmL5/r4L6ezemlPNRIYcPMagT8rmVW9ONRMZcuQYjoTIESU5oiRHlOSIkhxRktM9PD+e5kl1kCgH2d1/b23I8k2OKMkRJTlL95Q273sXvIKLovzV5n2abjb7Nc0raPkmR5TkiJKcYx6eBzfvPO+AUbqd2jvLNzmiJEeU5IiSHFGSI0pyREmOKMkRJTmiJEeU5IiSHFGSM/QpIU+U8YzzpfGbnPBg+SZHlOSIkhxRkiNKckRJjijJESU5oiRHlOSIkhxRkiNKckRJjijJESU5oiRHlOR8ASDSZG0XJSBRAAAAAElFTkSuQmCC" alt="Esquema" width="200" height="80">
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+
+    <!-- CÓDIGO FUENTE -->
+    <tr>
+        <td colspan="3" bgcolor="#A9A9A9" align="center">
+            <b>Aquí hi anirà el codi font</b><br>
+            <font face="Courier" size="2">
+                function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }
+            </font>
+        </td>
+    </tr>
+</table>
+
+<script>
+function comprovar(){
+    if (document.f1.nom.value == ""){
+        alert("Això no potser!");
+        return 0;
+    }
+}
+</script>
+
+</body>
+</html>
